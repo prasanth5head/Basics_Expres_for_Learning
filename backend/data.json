@@ -1,0 +1,9 @@
+{
+    "post":{
+        "id": 1,
+        "title": "Understanding JSON Structure",
+        "author": "Sowmiya",
+        "date": "2023-02-04",
+        "content": "JSON (JavaScript Object Notation) is a lightweight data-interchange format that is easy for humans to read and write, and easy for machines to parse and generate. It is commonly used for transmitting data in web applications."
+    }
+}
